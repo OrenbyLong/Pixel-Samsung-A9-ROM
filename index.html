@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="vi" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pixel Experience - Galaxy A9 (2018)</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Inter', sans-serif; }
+        .fade-in { animation: fadeIn 0.8s ease-out forwards; }
+        @keyframes fadeIn { from { opacity: 0; transform: translateY(20px); } to { opacity: 1; transform: translateY(0); } }
+        .note-box { border-left: 4px solid #f59e0b; background: rgba(245, 158, 11, 0.1); }
+    </style>
+</head>
+<body class="bg-slate-950 text-slate-200">
+
+    <nav class="sticky top-0 z-50 backdrop-blur-md bg-slate-950/80 border-b border-slate-800 p-4">
+        <div class="max-w-5xl mx-auto flex justify-between items-center">
+            <span class="text-xl font-bold bg-gradient-to-r from-blue-400 to-indigo-500 bg-clip-text text-transparent">Pixel Experience A9</span>
+            <div class="flex items-center space-x-4 text-sm font-medium">
+                <a href="#download" class="hover:text-blue-400 transition" data-i18n="nav_download">ROMs</a>
+                <a href="#guide" class="hover:text-blue-400 transition" data-i18n="nav_guide">Guide</a>
+                <select id="langSwitcher" onchange="changeLanguage(this.value)" class="bg-slate-900 border border-slate-700 rounded-lg px-2 py-1 text-xs cursor-pointer hover:border-blue-500 transition outline-none">
+                    <option value="vi">🇻🇳 Tiếng Việt</option>
+                    <option value="en">🇺🇸 English</option>
+                </select>
+            </div>
+        </div>
+    </nav>
+
+    <main class="max-w-5xl mx-auto px-4 py-12">
+        <header class="text-center mb-16 fade-in">
+            <h1 class="text-4xl md:text-6xl font-bold mb-4" data-i18n="hero_title">Pixel Experience</h1>
+            <p class="text-slate-400 text-lg" data-i18n="hero_desc">Trải nghiệm thuần Google mượt mà cho Galaxy A9 (2018)</p>
+        </header>
+
+        <section id="download" class="mb-20 fade-in delay-100">
+            <h2 class="text-2xl font-semibold mb-8 text-center" data-i18n="rom_section">Danh sách ROM</h2>
+            <div class="grid md:grid-cols-2 gap-6 mb-12">
+                <div class="bg-slate-900 rounded-2xl p-6 border border-slate-800 shadow-lg hover:border-blue-500/50 transition">
+                    <h3 class="text-xl font-bold mb-2">Pixel Experience 12</h3>
+                    <p class="text-sm text-emerald-400 mb-2 font-medium" data-i18n="status_stable">Ổn định</p>
+                    <p class="text-slate-400 text-sm mb-4" data-i18n="desc_pe12">Bản ổn định nhất, mượt mà, nhưng Zalo có thể bị khởi động lại.</p>
+                    <a href="https://www.mediafire.com/file/lm15mkz2saferhl/Pixel_12.zip/file" target="_blank" class="block w-full bg-blue-600 text-white py-3 rounded-xl font-bold hover:bg-blue-700 transition text-center" data-i18n="btn_download">Tải về</a>
+                </div>
+                <div class="bg-slate-900 rounded-2xl p-6 border border-slate-800 shadow-lg hover:border-indigo-500/50 transition">
+                    <h3 class="text-xl font-bold mb-2">Pixel Experience 13</h3>
+                    <p class="text-sm text-red-400 mb-2 font-medium" data-i18n="status_unstable">Chưa ổn định</p>
+                    <p class="text-slate-400 text-sm mb-4" data-i18n="desc_pe13">Lỗi Camera, Flash, Zalo. Chỉ dành cho người dùng muốn vọc vạch.</p>
+                    <a href="https://www.mediafire.com/file/ttzgkm8fik2e2mx/PE13.zip/file" target="_blank" class="block w-full bg-indigo-600 text-white py-3 rounded-xl font-bold hover:bg-indigo-700 transition text-center" data-i18n="btn_download">Tải về</a>
+                </div>
+            </div>
+
+            <h3 class="text-xl font-semibold mb-6" data-i18n="essential_files">Tệp tin bổ sung (Cần thiết)</h3>
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+                <a href="https://www.mediafire.com/file/3cnovazlo41jkpt/OrangeFox-R11.1_4-Unofficial-a9y18qlte.img.tar/file" target="_blank" class="bg-slate-800 p-4 rounded-xl text-center border border-slate-700 hover:border-emerald-500 transition text-sm font-medium" data-i18n="file_recovery">Recovery</a>
+                <a href="https://www.mediafire.com/file/asx0cq0tpup1bv1/thongass000-v4.4.205-stable.zip/file" target="_blank" class="bg-slate-800 p-4 rounded-xl text-center border border-slate-700 hover:border-emerald-500 transition text-sm font-medium" data-i18n="file_kernel">Custom Kernel</a>
+                <a href="https://www.mediafire.com/file/df1uv72qsaggkhv/Disable_Dm-Verity_ForceEncrypt.zip/file" target="_blank" class="bg-slate-800 p-4 rounded-xl text-center border border-slate-700 hover:border-emerald-500 transition text-sm font-medium" data-i18n="file_dfe">Disable DFE</a>
+                <a href="https://www.mediafire.com/file/g7aaq1u2mlnoyh1/GSI-SCREEN-LOCK-FIX-v3.1.zip/file" target="_blank" class="bg-slate-800 p-4 rounded-xl text-center border border-slate-700 hover:border-emerald-500 transition text-sm font-medium" data-i18n="file_gsi">GSI & Lock Fix</a>
+            </div>
+        </section>
+
+        <section id="guide" class="space-y-8 fade-in delay-200">
+            <h2 class="text-3xl font-bold text-center mb-8" data-i18n="guide_title">Hướng dẫn cài đặt</h2>
+            
+            <!-- Step 0 -->
+            <div class="bg-slate-900 rounded-2xl p-8 border border-slate-800">
+                <h3 class="text-xl font-semibold mb-6 text-amber-400" data-i18n="guide_p0_title">0. Mở khóa OEM & Cài Recovery</h3>
+                <div class="space-y-4 text-slate-300 text-sm">
+                    <p data-i18n="guide_p0_1">1. Bật 'Mở khóa OEM' & 'Gỡ lỗi USB'. Máy sẽ yêu cầu Factory Reset.</p>
+                    <p data-i18n="guide_p0_2">2. Sau khi reset xong: Thiết lập sơ bộ, kiểm tra Developer Options xem đã hiện "Bootloader already unlocked" chưa.</p>
+                    <p data-i18n="guide_p0_3">3. Vào Download Mode:</p>
+                    <ul class="list-disc ml-6 space-y-1">
+                        <li data-i18n="guide_p0_3_a">Có Bixby: Nguồn + Giảm âm lượng + Bixby.</li>
+                        <li data-i18n="guide_p0_3_b">Không Bixby: Tăng + Giảm âm lượng + Cắm cáp USB.</li>
+                    </ul>
+                    <p data-i18n="guide_p0_3_c">Flash TWRP/OrangeFox qua Odin.</p>
+                </div>
+            </div>
+
+            <!-- Step 1 -->
+            <div class="bg-slate-900 rounded-2xl p-8 border border-slate-800">
+                <h3 class="text-xl font-semibold mb-6 text-blue-400" data-i18n="guide_p1_title">1. Wipe & Format</h3>
+                <div class="space-y-4 text-slate-300 text-sm">
+                    <p data-i18n="guide_p1_1">Vào Recovery:</p>
+                    <ul class="list-disc ml-6 space-y-1">
+                        <li data-i18n="guide_p1_1_a">Có Bixby: Nguồn + Tăng âm lượng + Bixby.</li>
+                        <li data-i18n="guide_p1_1_b">Không Bixby: Nguồn + Tăng âm lượng.</li>
+                    </ul>
+                    <p data-i18n="guide_p1_2">Wipe > Dalvik, System, Data, Cache > Swipe.</p>
+                    <p data-i18n="guide_p1_3">Chọn Format Data > Nhập 'yes'.</p>
+                </div>
+            </div>
+
+            <!-- Step 2 -->
+            <div class="bg-slate-900 rounded-2xl p-8 border border-slate-800">
+                <h3 class="text-xl font-semibold mb-6 text-emerald-400" data-i18n="guide_p2_title">2. Flash ROM & Kernel</h3>
+                <div class="space-y-4 text-slate-300 text-sm">
+                    <p data-i18n="guide_p2_1">Flash file ROM (.zip).</p>
+                    <p data-i18n="guide_p2_2">Flash Kernel (nếu có yêu cầu).</p>
+                </div>
+            </div>
+
+            <!-- Step 3 -->
+            <div class="bg-slate-900 rounded-2xl p-8 border border-slate-800">
+                <h3 class="text-xl font-semibold mb-6 text-purple-400" data-i18n="guide_p3_title">3. Flash DFE & Fix</h3>
+                <div class="space-y-4 text-slate-300 text-sm">
+                    <p data-i18n="guide_p3_1">Flash Disable Force Encryption (DFE) để tránh bootloop.</p>
+                    <p data-i18n="guide_p3_2">Flash GSI Fix & Lock Screen Fix (cực kỳ quan trọng).</p>
+                </div>
+            </div>
+            
+            <!-- Step 4 -->
+            <div class="bg-slate-900 rounded-2xl p-8 border border-slate-800">
+                <h3 class="text-xl font-semibold mb-6 text-indigo-400" data-i18n="guide_p4_title">4. Khởi động</h3>
+                <div class="space-y-4 text-slate-300 text-sm">
+                    <p data-i18n="guide_p4_1">Chọn Reboot > System.</p>
+                    <div class="note-box p-3 mt-4 text-amber-500 font-medium" data-i18n="tip_boot">Mẹo: Lần đầu khởi động lâu (khoảng 10 phút), đừng force reboot!</div>
+                </div>
+            </div>
+        </section>
+
+        <section id="comments" class="mt-16 fade-in delay-300">
+            <h2 class="text-2xl font-bold mb-6 text-center" data-i18n="comments_title">Bình luận / Hỏi đáp</h2>
+            <div class="bg-slate-900 rounded-2xl p-6 border border-slate-800">
+                <div class="mb-6">
+                    <input type="text" id="userName" placeholder="Tên của bạn" class="w-full bg-slate-800 border border-slate-700 rounded-lg p-3 mb-3 text-sm focus:outline-none focus:border-blue-500">
+                    <textarea id="userComment" placeholder="Bạn cần hỗ trợ gì?" class="w-full bg-slate-800 border border-slate-700 rounded-lg p-3 mb-3 text-sm h-24 focus:outline-none focus:border-blue-500"></textarea>
+                    <div class="mb-3">
+                        <label class="text-xs text-slate-400 block mb-1" data-i18n="comment_upload_hint">Đăng ảnh lên đây để hỗ trợ:</label>
+                        <input type="file" id="fileInput" accept="image/*,video/*" class="text-xs text-slate-400">
+                    </div>
+                    <button onclick="addComment()" class="w-full bg-blue-600 py-3 rounded-xl font-bold hover:bg-blue-700 transition" data-i18n="btn_send">Gửi bình luận</button>
+                </div>
+                <div id="commentList" class="space-y-4"></div>
+            </div>
+        </section>
+    </main>
+
+    <script>
+        const translations = {
+            vi: {
+                nav_download: "ROMs", nav_guide: "Hướng dẫn", hero_title: "Pixel Experience", hero_desc: "Trải nghiệm thuần Google mượt mà cho Galaxy A9 (2018)",
+                rom_section: "Danh sách ROM", status_stable: "Ổn định", status_unstable: "Chưa ổn định",
+                desc_pe12: "Bản ổn định nhất, mượt mà, nhưng Zalo có thể bị khởi động lại.", desc_pe13: "Lỗi Camera, Flash, Zalo. Chỉ dành cho người dùng muốn vọc vạch.", btn_download: "Tải về",
+                essential_files: "Tệp tin bổ sung (Cần thiết)", file_recovery: "Recovery", file_kernel: "Custom Kernel", file_dfe: "Disable DFE", file_gsi: "GSI & Lock Fix",
+                btn_send: "Gửi bình luận", delete: "Xóa", reply: "Trả lời",
+                guide_title: "Hướng dẫn cài đặt", guide_p0_title: "0. Mở khóa OEM & Cài Recovery", guide_p0_1: "1. Bật 'Mở khóa OEM' & 'Gỡ lỗi USB'. Máy sẽ yêu cầu Factory Reset.",
+                guide_p0_2: "2. Sau khi reset xong: Thiết lập sơ bộ, kiểm tra Developer Options xem đã hiện 'Bootloader already unlocked' chưa.",
+                guide_p0_3: "3. Vào Download Mode:", guide_p0_3_a: "Có Bixby: Nguồn + Giảm âm lượng + Bixby.", guide_p0_3_b: "Không Bixby: Tăng + Giảm âm lượng + Cắm cáp USB.", guide_p0_3_c: "Flash TWRP/OrangeFox qua Odin.", note_battery: "Lưu ý: Pin phải trên 50%.",
+                guide_p1_title: "1. Wipe & Format", guide_p1_1: "Vào Recovery:", guide_p1_1_a: "Có Bixby: Nguồn + Tăng âm lượng + Bixby.", guide_p1_1_b: "Không Bixby: Nguồn + Tăng âm lượng.", guide_p1_2: "Wipe > Dalvik, System, Data, Cache > Swipe.", guide_p1_3: "Chọn Format Data > Nhập 'yes'.",
+                guide_p2_title: "2. Flash ROM & Kernel", guide_p2_1: "Flash file ROM (.zip).", guide_p2_2: "Flash Kernel (nếu có yêu cầu).",
+                guide_p3_title: "3. Flash DFE & Fix", guide_p3_1: "Flash Disable Force Encryption (DFE) để tránh bootloop.", guide_p3_2: "Flash GSI Fix & Lock Screen Fix (cực kỳ quan trọng).",
+                guide_p4_title: "4. Khởi động", guide_p4_1: "Chọn Reboot > System.", tip_boot: "Mẹo: Lần đầu khởi động lâu (khoảng 10 phút), đừng force reboot!",
+                comments_title: "Bình luận / Hỏi đáp", comment_upload_hint: "Đăng ảnh lên đây để hỗ trợ:"
+            },
+            en: {
+                nav_download: "ROMs", nav_guide: "Guide", hero_title: "Pixel Experience", hero_desc: "The smoothest pure Google experience",
+                rom_section: "Available ROMs", status_stable: "Stable", status_unstable: "Unstable",
+                desc_pe12: "Most stable version, smooth, but Zalo might bootloop.", desc_pe13: "Camera/Flash/Zalo bugs. Only for enthusiasts.", btn_download: "Download",
+                essential_files: "Essential Files", file_recovery: "Recovery", file_kernel: "Custom Kernel", file_dfe: "Disable DFE", file_gsi: "GSI & Lock Fix",
+                btn_send: "Send Comment", delete: "Delete", reply: "Reply",
+                guide_title: "Installation Guide", guide_p0_title: "0. OEM Unlock & Recovery", guide_p0_1: "1. Enable 'OEM Unlock' & 'USB Debugging'. Phone will Factory Reset.",
+                guide_p0_2: "2. After reset: Setup, check Dev Options for 'Bootloader already unlocked'.",
+                guide_p0_3: "3. Enter Download Mode:", guide_p0_3_a: "With Bixby: Power + Vol Down + Bixby.", guide_p0_3_b: "No Bixby: Vol Up + Vol Down + USB Cable.", guide_p0_3_c: "Flash TWRP/OrangeFox via Odin.", note_battery: "Note: Charge > 50%.",
+                guide_p1_title: "1. Wipe & Format", guide_p1_1: "Recovery:", guide_p1_1_a: "With Bixby: Power + Vol Up + Bixby.", guide_p1_1_b: "No Bixby: Power + Vol Up.", guide_p1_2: "Wipe > Dalvik, System, Data, Cache > Swipe.", guide_p1_3: "Format Data > Type 'yes'.",
+                guide_p2_title: "2. Flash ROM & Kernel", guide_p2_1: "Flash ROM zip.", guide_p2_2: "Flash Kernel (if required).",
+                guide_p3_title: "3. Flash DFE & Fix", guide_p3_1: "Flash DFE to avoid bootloop.", guide_p3_2: "Flash GSI Fix & Lock Screen Fix (Critical).",
+                guide_p4_title: "4. Reboot", guide_p4_1: "Reboot > System.", tip_boot: "Tip: First boot can take 10 minutes. Do not force restart!",
+                comments_title: "Comments / Questions", comment_upload_hint: "Upload image/video here for support:"
+            }
+        };
+
+        function changeLanguage(lang) {
+            document.querySelectorAll('[data-i18n]').forEach(el => {
+                const key = el.getAttribute('data-i18n');
+                if (translations[lang][key]) el.textContent = translations[lang][key];
+            });
+            localStorage.setItem('prefLang', lang);
+            renderComments();
+        }
+
+        let comments = JSON.parse(localStorage.getItem('pe_a9_comments') || '[]');
+
+        function renderComments() {
+            const list = document.getElementById('commentList');
+            const lang = localStorage.getItem('prefLang') || 'vi';
+            list.innerHTML = '';
+            
+            comments.forEach((c, index) => {
+                const div = document.createElement('div');
+                div.className = "bg-slate-800 p-4 rounded-xl border border-slate-700";
+                div.innerHTML = `
+                    <div class="flex justify-between">
+                        <p class="font-bold text-blue-400 text-sm">${c.name}</p>
+                        <button onclick="deleteComment(${index})" class="text-xs text-red-500 hover:text-red-300">${translations[lang].delete}</button>
+                    </div>
+                    <p class="text-slate-300 text-sm mt-1">${c.text}</p>
+                    ${c.media ? `<img src="${c.media}" class="mt-2 max-w-xs rounded shadow-lg">` : ''}
+                    <div class="flex gap-3 mt-2">
+                        <button onclick="toggleReplyBox(${index})" class="text-xs text-slate-500 hover:text-blue-400">${translations[lang].reply}</button>
+                    </div>
+                    <div id="replyBox-${index}" class="hidden mt-2 border-t border-slate-700 pt-2">
+                        <input type="text" id="replyName-${index}" placeholder="${lang === 'vi' ? 'Tên' : 'Name'}" class="w-full bg-slate-900 border border-slate-700 rounded p-2 text-xs mb-1">
+                        <textarea id="replyText-${index}" placeholder="${lang === 'vi' ? 'Nội dung...' : 'Content...'}" class="w-full bg-slate-900 border border-slate-700 rounded p-2 text-xs mb-1"></textarea>
+                        <button onclick="submitReply(${index})" class="bg-blue-600 text-white px-3 py-1 rounded text-xs">${lang === 'vi' ? 'Gửi' : 'Send'}</button>
+                    </div>
+                    <div class="mt-2 pl-4 border-l-2 border-slate-700 space-y-2">
+                        ${c.replies.map((r, rIndex) => `
+                            <div class="flex justify-between group">
+                                <p class="text-xs text-slate-300"><span class="font-bold text-indigo-400">${r.name}:</span> ${r.text}</p>
+                                <button onclick="deleteReply(${index}, ${rIndex})" class="text-[10px] text-red-500 opacity-0 group-hover:opacity-100">${translations[lang].delete}</button>
+                            </div>
+                        `).join('')}
+                    </div>
+                `;
+                list.appendChild(div);
+            });
+        }
+
+        function toggleReplyBox(index) {
+            document.getElementById(`replyBox-${index}`).classList.toggle('hidden');
+        }
+
+        function addComment() {
+            const name = document.getElementById('userName').value;
+            const text = document.getElementById('userComment').value;
+            const fileInput = document.getElementById('fileInput');
+            if(!name || !text) return;
+            
+            const handleAdd = (mediaData) => {
+                comments.push({ name, text, replies: [], media: mediaData });
+                localStorage.setItem('pe_a9_comments', JSON.stringify(comments));
+                renderComments();
+                document.getElementById('userComment').value = '';
+                document.getElementById('userName').value = '';
+                document.getElementById('fileInput').value = '';
+            };
+
+            if(fileInput.files.length > 0) {
+                const reader = new FileReader();
+                reader.onload = (e) => handleAdd(e.target.result);
+                reader.readAsDataURL(fileInput.files[0]);
+            } else {
+                handleAdd(null);
+            }
+        }
+
+        function submitReply(index) {
+            const name = document.getElementById(`replyName-${index}`).value;
+            const text = document.getElementById(`replyText-${index}`).value;
+            if(!name || !text) return;
+            comments[index].replies.push({ name, text });
+            localStorage.setItem('pe_a9_comments', JSON.stringify(comments));
+            renderComments();
+        }
+
+        function deleteComment(index) {
+            comments.splice(index, 1);
+            localStorage.setItem('pe_a9_comments', JSON.stringify(comments));
+            renderComments();
+        }
+
+        function deleteReply(cIndex, rIndex) {
+            comments[cIndex].replies.splice(rIndex, 1);
+            localStorage.setItem('pe_a9_comments', JSON.stringify(comments));
+            renderComments();
+        }
+
+        window.onload = () => {
+            const lang = localStorage.getItem('prefLang') || 'vi';
+            document.getElementById('langSwitcher').value = lang;
+            changeLanguage(lang);
+        }
+    </script>
+</body>
+</html>
